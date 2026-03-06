@@ -1,5 +1,6 @@
 # Uploaded user/product images
 /uploads/*
+
 !/uploads/.gitkeep
 
 # Operating System files
