@@ -117,7 +117,9 @@ include 'header.php';
                                     <p class="mb-1">Click to <span>upload product image</span> or drag and drop</p>
                                     <p class="text-white-50 fs-xs mb-0">PNG, JPG or WebP (Max 5MB)</p>
                                 </div>
-                                <input type="file" name="image" id="productImage" accept="image/*" required onchange="previewImage(this)">
+                                <input type="file" name="image" id="productImage" accept="image/*" required 
+                                    onchange="previewImage(this)"
+                                    onclick="event.stopPropagation()">  <!-- ✅ أضف هذا السطر -->
                             </div>
                             <div id="imagePreview" class="text-center d-none">
                                 <img src="" alt="Preview" class="mt-3">
